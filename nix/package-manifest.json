@@ -3,15 +3,15 @@
     "type": "github-release",
     "owner": "storytold",
     "repo": "photocraft",
-    "version": "0.24.2",
-    "tag": "v0.24.2",
-    "archive": "photocraft-0.24.2-linux-x86_64.tar.gz",
-    "url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.tar.gz",
-    "hash": "sha256-7E3Q1Rq76Jkhzupa935tFPF5nsusCB3zDQ60NnChJ2s="
+    "version": "0.24.3",
+    "tag": "v0.24.3",
+    "archive": "photocraft-0.24.3-linux-x86_64.tar.gz",
+    "url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.tar.gz",
+    "hash": "sha256-uDRL18e5j9s841iulzs5q9Mdp+lECJRqYi5ynDsqblc="
   },
   "package": {
     "repo": "photocraft",
-    "version": "0.24.2"
+    "version": "0.24.3"
   },
   "binary": {
     "name": "photocraft"
